@@ -1,59 +1,50 @@
-# 📊 Stock Portfolio Tracker – Python
+# 📈 Stock Portfolio Tracker
 
-## About the Project
-The Stock Portfolio Tracker is a simple Python project that calculates the total investment value of selected stocks.
+## 📌 About the Project
+The Stock Portfolio Tracker is a beginner-friendly Python project developed using Google Colab. It helps users track their stock investments, calculate individual stock values, and find their total investment.
 
-Users can enter stock names and quantities. The program uses predefined stock prices stored in a Python dictionary to calculate the investment value.
+Users can select stocks from a predefined list, enter quantities, view their portfolio summary, and save their details in TXT or CSV format.
 
-The final portfolio report is also saved in a text file.
-
-## Features
-- Displays available stocks and their prices.
+## ✨ Features
+- Displays available stocks and their predefined prices.
 - Accepts stock names and quantities from users.
-- Checks stock availability.
-- Calculates individual stock values.
+- Calculates individual stock investments.
+- Displays the complete portfolio summary.
 - Calculates total investment.
-- Saves the portfolio report in a `.txt` file.
+- Saves portfolio details in TXT or CSV format.
+- Handles invalid inputs.
 
-## Technologies Used
+## 🛠️ Technologies Used
 - Python
-- Dictionary
-- Loops and conditional statements
-- Basic arithmetic operations
-- File handling
+- Google Colab
+- Dictionaries
+- Functions and Loops
+- Conditional Statements
+- File Handling
+- CSV Module
 
-## How to Run
-1. Clone the repository.
-2. Open the project folder.
-3. Run the following command:
+## ▶️ How to Run
+1. Open the Google Colab notebook.
+2. Run the code cells one by one.
+3. Enter the stock name and quantity when prompted.
+4. View your portfolio summary.
+5. Choose whether to save the portfolio.
 
-   ```bash
-   python stock_tracker.py
-   ```
+## 🧮 Calculation
+**Investment = Stock Price × Quantity**
 
-4. Enter the stock names and quantities.
-5. View your total investment.
+**Total Investment = Sum of all stock investments**
 
-## Sample Calculation
-- AAPL: 5 × $180 = $900
-- TSLA: 2 × $250 = $500
+## 🎯 Learning Outcomes
+- Understanding Python dictionaries.
+- Using loops and conditional statements.
+- Creating and calling functions.
+- Handling user input and errors.
+- Performing calculations.
+- Working with TXT and CSV files.
 
-**Total Investment = $1,400**
+## ⚠️ Note
+The stock prices are predefined sample values and are not live market prices.
 
-## Learning Outcomes
-Through this project, I practised:
-- Using Python dictionaries.
-- Getting user input.
-- Performing arithmetic calculations.
-- Applying loops and conditions.
-- Reading and writing text files.
-
-**Note:** Stock prices are predefined sample values and are not live market prices.
-
-## Author
-A. Shruti
-
-**Project:** Stock Portfolio Tracker – Python
-
----
-⭐ Thank you for visiting my repository!
+## 👩‍💻 Author
+Created as a beginner-level Python project using Google Colab.
